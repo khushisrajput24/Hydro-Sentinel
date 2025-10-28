@@ -1,0 +1,49 @@
+{
+  "name": "QualityReading",
+  "type": "object",
+  "properties": {
+    "tds": {
+      "type": "number",
+      "description": "Total Dissolved Solids in ppm"
+    },
+    "lead_ppb": {
+      "type": "number",
+      "description": "Lead concentration in parts per billion"
+    },
+    "arsenic_ppb": {
+      "type": "number",
+      "description": "Arsenic concentration in parts per billion"
+    },
+    "mercury_ppb": {
+      "type": "number",
+      "description": "Mercury concentration in parts per billion"
+    },
+    "cadmium_ppb": {
+      "type": "number",
+      "description": "Cadmium concentration in parts per billion"
+    },
+    "timestamp": {
+      "type": "string",
+      "format": "date-time",
+      "description": "When the reading was taken"
+    },
+    "location": {
+      "type": "string",
+      "description": "Sensor location"
+    },
+    "quality_status": {
+      "type": "string",
+      "enum": [
+        "safe",
+        "warning",
+        "critical"
+      ],
+      "description": "Overall water quality status"
+    }
+  },
+  "required": [
+    "tds",
+    "timestamp",
+    "location"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "name": "WaterMetric",
+  "type": "object",
+  "properties": {
+    "flow_rate": {
+      "type": "number",
+      "description": "Water flow rate in liters per minute"
+    },
+    "pressure": {
+      "type": "number",
+      "description": "Water pressure in PSI"
+    },
+    "daily_usage": {
+      "type": "number",
+      "description": "Daily water consumption in liters"
+    },
+    "timestamp": {
+      "type": "string",
+      "format": "date-time",
+      "description": "When the reading was taken"
+    },
+    "location": {
+      "type": "string",
+      "description": "Sensor location (e.g., main_inlet, kitchen, bathroom)"
+    },
+    "leak_detected": {
+      "type": "boolean",
+      "description": "Whether a leak was detected"
+    }
+  },
+  "required": [
+    "flow_rate",
+    "pressure",
+    "timestamp",
+    "location"
+  ]
+}

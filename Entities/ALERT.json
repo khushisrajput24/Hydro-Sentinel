@@ -1,0 +1,60 @@
+{
+  "name": "Alert",
+  "type": "object",
+  "properties": {
+    "alert_type": {
+      "type": "string",
+      "enum": [
+        "leak_detected",
+        "pressure_drop",
+        "contamination",
+        "tds_anomaly",
+        "heavy_metal_detected"
+      ],
+      "description": "Type of alert"
+    },
+    "severity": {
+      "type": "string",
+      "enum": [
+        "low",
+        "medium",
+        "high",
+        "critical"
+      ],
+      "description": "Alert severity level"
+    },
+    "message": {
+      "type": "string",
+      "description": "Alert message"
+    },
+    "location": {
+      "type": "string",
+      "description": "Location where alert was triggered"
+    },
+    "metric_value": {
+      "type": "number",
+      "description": "The metric value that triggered the alert"
+    },
+    "timestamp": {
+      "type": "string",
+      "format": "date-time",
+      "description": "When the alert was created"
+    },
+    "resolved": {
+      "type": "boolean",
+      "description": "Whether the alert has been resolved"
+    },
+    "resolved_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "When the alert was resolved"
+    }
+  },
+  "required": [
+    "alert_type",
+    "severity",
+    "message",
+    "location",
+    "timestamp"
+  ]
+}
