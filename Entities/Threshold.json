@@ -1,0 +1,48 @@
+{
+  "name": "Threshold",
+  "type": "object",
+  "properties": {
+    "parameter": {
+      "type": "string",
+      "enum": [
+        "flow_rate",
+        "pressure",
+        "tds",
+        "lead",
+        "arsenic",
+        "mercury",
+        "cadmium"
+      ],
+      "description": "Parameter being monitored"
+    },
+    "min_safe": {
+      "type": "number",
+      "description": "Minimum safe value"
+    },
+    "max_safe": {
+      "type": "number",
+      "description": "Maximum safe value"
+    },
+    "warning_threshold": {
+      "type": "number",
+      "description": "Value at which to issue a warning"
+    },
+    "critical_threshold": {
+      "type": "number",
+      "description": "Value at which to issue critical alert"
+    },
+    "unit": {
+      "type": "string",
+      "description": "Unit of measurement"
+    },
+    "enabled": {
+      "type": "boolean",
+      "description": "Whether monitoring is enabled for this parameter"
+    }
+  },
+  "required": [
+    "parameter",
+    "unit",
+    "enabled"
+  ]
+}
